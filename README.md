@@ -2,7 +2,7 @@
 
 This repository contains practical examples to enhance **MongoDB** querying skills, ranging from basic CRUD operations to complex Aggregation Pipeline scenarios.
 
-## 📂 Contents
+##  Contents
 
 The project consists of two main sections:
 
@@ -18,9 +18,9 @@ The project consists of two main sections:
     *   Data transformation and filtering (`$project`, `$match`, `$unwind`).
     *   Conditional grouping and statistics (`$bucket`).
 
-## 🚀 Datasets Used
+##  Datasets Used
 *   **sample_airbnb:** MongoDB Atlas sample dataset.
 *   **Custom Data:** Scenario-based test data such as `orders`, `customers`, and `market`.
 
-## 💡 How to Use
+##  How to Use
 You can test these queries in your local MongoDB environment or on MongoDB Atlas. The files are structured as a step-by-step cheat sheet.
